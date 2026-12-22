@@ -1,7 +1,7 @@
 {
   "header": {
     "name": "Airlangga Yudiatama",
-    "description": "👋 Hi, I'm Angga. I'm a software engineer specializing in backend Python, JavaScript, and Java. I care deeply about building microservices and integration. I'm currently studying machine learning and heading towards to data science. 😁",
+    "description": "👋 Hi, I'm Angga, a software engineer focused on backend work in Python, JavaScript, and Java. I build microservices and system integrations. Right now I'm studying machine learning and moving toward data science. 😁",
     "city": "Bogor, West Java",
     "country": "Indonesia",
     "flag": "i-flagpack-id",
@@ -139,7 +139,7 @@
         "title": "Values",
         "items": [
           {
-            "label": "Fast self-taught",
+            "label": "Fast Self-Learner",
             "icon": "i-ph-fast-forward"
           },
           {
@@ -147,15 +147,15 @@
             "icon": "i-ph-users-three"
           },
           {
-            "label": "Interest Learn Something New",
+            "label": "Always Learning",
             "icon": "i-ph-book-open-text"
           },
           {
-            "label": "Teamwork Spirit",
+            "label": "Team Player",
             "icon": "i-ph-users"
           },
           {
-            "label": "Design Entushiast",
+            "label": "Design Enthusiast",
             "icon": "i-ph-paint-brush"
           },
           {
@@ -192,14 +192,14 @@
             "i-devicon-python"
           ],
           "detail": [
-            "Maintained and extended 2 dashboards (internal & partner) deployed across Indonesia, Malaysia, Singapore, and Thailand, 2 backends (Node.js & Golang), and 1 embedded webapp inside Alfagift and myPertamina via webview architecture",  
-            "Standardized table components and filter/sort behavior across all menus in both dashboards with full backend alignment, and resolved critical transaction-view filter/sort bugs — improving UI consistency and query reliability by ~75%",
-            "Refactored all three frontend codebases (internal dashboard, partner dashboard, webapp) to enforce ESLint standards and migrated from CRA to Vite, cutting build time from ~3 min to under 30s and dev server startup from ~45s to under 2s",
-            "Achieved ~80% code coverage across all frontends via unit and integration tests, updated GitHub Actions workflows to align with the new Vite pipeline, and migrated Node.js backends from Yarn to Bun — reducing dependency install & build time from ~10 min to under 1 min",
-            "Implemented a PIN screen across both Alfagift and myPertamina webapps integrated with Node.js backend — replacing OTP delivery via email/SMS/WhatsApp and cutting authentication delivery costs by ~85%",
-            "Migrated heavy CSV export jobs from Node.js to Golang via a Kafka-based async queue, with email notifications on job completion/failure and on-demand download link — reducing export processing time from 30+ minutes to under 1 minute",
-            "Built a dynamic PDF report generator for partner sustainability and monthly reports with coordinate-based label/value positioning over a base template image, eliminating manual document preparation & calculation",
-            "Integrated live market price data into the UCO price management interface for comparison, and redesigned the interface to support both Cronicle-scheduled and instant apply-now price updates — reducing pricing update time from a multi-step manual process to under 30 seconds",
+            "Maintained and extended 2 dashboards (internal & partner) deployed across Indonesia, Malaysia, Singapore, and Thailand, 2 backends (Node.js & Golang), and 1 webapp embedded in Alfagift and myPertamina through a webview",
+            "Standardized table components and filter/sort behavior across every menu in both dashboards, matched to the backend, and fixed critical filter/sort bugs in the transaction view",
+            "Refactored all three frontend codebases (internal dashboard, partner dashboard, webapp) to pass ESLint and migrated them from CRA to Vite, cutting build time from ~3 min to under 30s and dev server startup from ~45s to under 2s",
+            "Reached ~80% code coverage across all frontends with unit and integration tests, updated GitHub Actions for the Vite pipeline, and moved Node.js backends from Yarn to Bun, cutting install & build time from ~10 min to under 1 min",
+            "Implemented a PIN screen in the Alfagift and myPertamina webapps backed by Node.js, replacing OTP delivery via email/SMS/WhatsApp and cutting authentication delivery costs by ~85%",
+            "Moved heavy CSV export jobs from Node.js to Golang on a Kafka-based async queue, with email notification on completion/failure and an on-demand download link, cutting export time from 30+ minutes to under 1 minute",
+            "Built a PDF generator for partner sustainability and monthly reports that places labels and values by coordinate over a base template image, replacing manual document preparation & calculation",
+            "Added live market prices to the UCO price management page for comparison and redesigned it to support both Cronicle-scheduled and apply-now price updates, cutting a multi-step manual update to under 30 seconds",
             "Developed an AI-powered support chatbot using AWS Lambda and integrated it into both the embedded webapp and Flutter mobile app, reducing repetitive support query load by ~65%"
           ],
           "isprogress": true
@@ -217,19 +217,19 @@
             "i-devicon-mysql"
           ],
           "detail": [
-            "Built a one-stop internal operations platform that centralizes access to multiple applications, including meeting management, support management, daily monitoring reports, and MHCA work logs.",
-            "Developed a complete meeting module covering invitation workflows, attendance tracking, and management Minutes of Meeting (MoM) file, improving documentation accuracy each meeting by ~90%.",
-            "Implemented a support management system with PIC assignment, equipment/tool tracking, and a real-time support dashboard, accelerating support handling by 50%.",
-            "Created daily operational reporting for tickets, link status, support tasks, backup storage, firewall status, FortiMail health, and daily notes, increasing monitoring efficiency by 60%.",
-            "Built MHCA work-log features enabling staff to record tasks, progress updates, issues, completion/hold status, and upload files, improving workflow transparency by 80%.",
-            "Delivered a unified single-login portal with centralized navigation and role-based access, reducing tool-switching time across teams by 70%."
+            "Built an internal operations platform that puts several applications behind one entry point: meeting management, support management, daily monitoring reports, and MHCA work logs.",
+            "Developed the meeting module: invitations, attendance tracking, and Minutes of Meeting (MoM) files.",
+            "Implemented support management with PIC assignment, equipment/tool tracking, and a real-time support dashboard.",
+            "Created daily operational reports covering tickets, link status, support tasks, backup storage, firewall status, FortiMail health, and daily notes.",
+            "Built MHCA work-log features so staff can record tasks, progress, issues, completion/hold status, and upload files.",
+            "Delivered a single-login portal with shared navigation and role-based access to every module."
           ]
         },
         {
           "place": "PT Toyota Astra Financial Services",
           "link": "https://taf.co.id",
           "position": "Web Developer - Freelance",
-          "since": "Mar 2025 - Mei 2025",
+          "since": "Mar 2025 - May 2025",
           "image": "/images/etc/taf.png",
           "tech": [
             "i-logos-python",
@@ -244,13 +244,12 @@
             "Supported offline stock checking, allowing staff to scan and store data without internet",
             "Built sync engine to push offline data to the main ERP once connection is restored",
             "Prevented barcode fraud by detecting typed input vs camera-based scan",
-            "Reduced audit processing time by ~60%, and decreased manipulation risk by ~90%",
-            "Enabled seamless offline-to-online transition with data integrity ensured during sync"
+            "Reduced audit processing time by ~60%"
           ]
         },
         {
           "place": "PT Sungai Mas Inti Gasindo",
-          "link": "https://google.com",
+          "link": "#",
           "position": "Web Developer - Freelance",
           "since": "Dec 2024 - Feb 2025",
           "image": "/images/etc/pertamina.png",
@@ -263,9 +262,9 @@
             "Built a web application to manage LPG product sales and inventory across multiple branches",
             "Deployed in 10+ branches, supporting daily transactions and stock monitoring",
             "Implemented custom business rules: max 3 units/month for personal use and 15 units/month for companies",
-            "Standardized inventory and sales reports across all branches, improving monitoring accuracy by ~80%",
-            "Reduced manual quota-checking time by ~70% through automated business rule logic",
-            "Handled 10,000+ LPG transactions monthly, ensuring compliance with regional distribution rules"
+            "Standardized inventory and sales reports across all branches",
+            "Reduced manual quota-checking time by ~70% by enforcing the quota rules in the system",
+            "Handled 10,000+ LPG transactions monthly under the regional distribution rules"
           ]
         },
         {
@@ -286,9 +285,8 @@
           "detail": [
             "Collaborated on API development and payment gateway integration for clinic systems using Flutter, Django and PostgreSQL",
             "Fixed critical bugs that improved system stability and reduced error reports from clients by ~60%",
-            "Developed reusable Flutter components like notifications with websocket etc., and a hybrid marketplace system to make development progress ~30x faster",
-            "Contributed to a 2x faster checkout flow at marketplace using hybrid system and unlocked new revenue opportunities",
-            "Contributed to faster development cycles by debugging and refactoring shared components"
+            "Developed reusable Flutter components (e.g. websocket notifications) and a hybrid marketplace system shared across projects",
+            "Made the marketplace checkout flow 2x faster with the hybrid system"
           ]
         },
         {
@@ -333,9 +331,8 @@
             "i-devicon-mysql"
           ],
           "detail": [
-            "Developed a web-based Simkesling system to manage medical waste across hospitals and health centers. Included features for waste categorization, transporter assignment, and reporting per facility. Helping reduce manual data entry and improving reporting accuracy by ~80%",
-            "Used by 50+ hospitals and health centers to track and standarization report medical waste efficiently",
-            "Improved regulatory compliance and reduced manual reporting effort"
+            "Developed Simkesling, a web system for managing medical waste across hospitals and health centers, with waste categorization, transporter assignment, and per-facility reporting that replaced manual data entry",
+            "Used by 50+ hospitals and health centers to track and report medical waste in one standard format"
           ]
         },
         {
@@ -351,7 +348,7 @@
             "i-devicon-sqlite"
           ],
           "detail": [
-            "Built a Flutter app for hospital queue management, doctor schedules, and emergency features — deployed in 3 hospitals across Makassar, Sumatera, and West Java",
+            "Built a Flutter app for hospital queue management, doctor schedules, and emergency features, deployed in 3 hospitals across Makassar, Sumatera, and West Java",
             "Integrated with SIMRS APIs to support real-time queue and booking updates",
             "Served 10,000+ patients monthly, enabling remote booking and reducing average wait times by ~40%"
           ]
@@ -372,8 +369,7 @@
           "detail": [
             "Built a web E-Collateral system for managing bank customer collateral (e.g., jewellery, documents)",
             "Deployed in 10+ branches and used by 50+ users across roles: admin, teller, warehouse, auditor",
-            "Enabled detailed tracking by rack, warehouse, and item attributes — reducing collateral search time by ~60%",
-            "Improved operational visibility and data accuracy with multi-level role-based access"
+            "Added tracking by rack, warehouse, and item attributes, reducing collateral search time by ~60%"
           ]
         },
         {
@@ -391,8 +387,8 @@
           "detail": [
             "Built a web platform (Lalapan Depok) for the Depok City Health Department to manage food safety training and certification (HSP)",
             "Supported 800+ users annually with multi-user/multi-level roles, including food handlers and admin staff",
-            "Enabled online registration, scheduling, and certificate issuance — reducing manual processing and improving access",
-            "Helped streamline public health certification for 200+ participants per batch, across 4 training batches annually"
+            "Enabled online registration, scheduling, and certificate issuance, replacing manual processing",
+            "Handled 200+ participants per batch across 4 training batches a year"
           ]
         },
         {
@@ -441,9 +437,8 @@
             "Improved driver coordination and reduced passenger wait time by ~40%",
             "=====",
             "Built a mobile app for taxi drivers to receive orders, update readiness status, and share real-time location",
-            "Used by drivers to handle 300–500+ orders weekly",
-            "Integrated with Firebase for real-time driver location updates to the web dashboard",
-            "Improved driver availability tracking and dispatch response efficiency"
+            "Used by drivers to handle 300-500+ orders weekly",
+            "Integrated with Firebase for real-time driver location updates to the web dashboard"
           ]
         },
         {
@@ -465,15 +460,13 @@
           "detail": [
             "Developed a multi-user platform for selling and managing training videos. Trainers can upload content, manage purchases, print receipts, and view sales reports",
             "Targeted for 20+ trainers and 100+ users with an expected 500+ annual transactions",
-            "Improved training delivery and content sales",
             "=====",
             "Trainers can upload new training videos, while users can purchase and stream content",
-            "Designed to support 200–300+ video views per month with real-time playback",
-            "Laid the foundation for mobile-first digital learning and scalable content delivery"
+            "Designed to support 200-300+ video views per month"
           ]
         },
         {
-          "place": "PT Mitrsoft Global Perdana",
+          "place": "PT Mitrasoft Global Perdana",
           "link": "https://mitrasoft.com/",
           "position": "Fullstack Developer - Freelance",
           "since": "Mar 2021 - May 2021",
@@ -482,7 +475,7 @@
           "detail": [
             "Built a reconciliation and reversal web tool for PPOB transactions, used internally by the company.",
             "Automated daily H+1 processing, replacing manual Excel updates with system-integrated syncing",
-            "Supported importing Excel files from multiple third-party vendors to streamline reconciliation inputs",
+            "Supported importing Excel files from multiple third-party vendors as reconciliation input",
             "Reduced reconciliation time by ~70% and improved accuracy for thousands of monthly transactions",
             "Enabled staff to filter by date range and payment type, then auto-update records in the core PPOB system"
           ]
@@ -502,7 +495,7 @@
           ]
         },
         {
-          "place": "PT Mitrsoft Global Perdana",
+          "place": "PT Mitrasoft Global Perdana",
           "link": "https://mitrasoft.com/",
           "position": "Fullstack Developer - Freelance",
           "since": "Mar 2020 - Nov 2020",
@@ -517,19 +510,19 @@
           ],
           "detail": [
             "Developed a web-based PPOB system for processing PDAM water bill payments in Bas Sampang",
-            "Used by 1–2 admins to process ~500+ customer payments monthly",
+            "Used by 1-2 admins to process ~500+ customer payments monthly",
             "Allowed receipt printing and report generation, replacing manual tracking",
-            "Improved transaction speed and reduced errors, enabling ~70% faster payment reconciliation",
+            "Made payment reconciliation ~70% faster",
             "=====",
-            "Built a multi-user invoicing platform for small businesses to streamline billing",
-            "Used by 2+ user generating 1000+ invoices annually",
+            "Built a multi-user invoicing platform for small businesses",
+            "Used by 2+ users generating 1,000+ invoices annually",
             "Enabled sending invoices with PDF attachments via email and tracking receipts",
-            "Reduced manual creating invoicing time by ~60% and improved payment tracking accuracy",
+            "Reduced manual invoicing time by ~60%",
             "=====",
             "Developed a payroll and HR platform with multi-level access for employee data and salary calculations",
             "Managed payroll for 20+ employees monthly",
             "Automated tax, overtime, and allowance calculations, and generated payroll summary reports",
-            "Reduced manual payroll workload by ~75%, improving payout accuracy and timeliness"
+            "Reduced manual payroll workload by ~75%"
           ]
         },
         {
@@ -551,19 +544,18 @@
           "detail": [
             "Developed a multi-user web platform for managing and tracking sales activity",
             "Integrated with Mapbox for real-time sales location tracking and route visualization",
-            "Used by 10+ salespeople and managers across multiple place",
+            "Used by 10+ salespeople and managers across multiple locations",
             "Features included monthly sales planning, revenue dashboards (monthly & historical), user and document management, and photo-based proof submission",
             "Reduced sales monitoring time by ~60% and improved report accuracy across teams",
             "=====",
-            "Built a mobile app for sales teams to plan monthly targets, upload reports, and ensure location authenticity",
+            "Built a mobile app for sales teams to plan monthly targets, upload reports, and prove they are on site",
             "Used by 10+ field staff, submitting 100+ proof photos and reports monthly",
             "Included location fraud detection to verify on-site presence",
-            "Synced directly with the web dashboard for unified planning and performance tracking",
-            "Improved sales monitoring efficiency by ~60% and enabled accurate field activity reporting"
+            "Synced plans and reports directly with the web dashboard"
           ]
         },
         {
-          "place": "PT Mitrsoft Global Perdana",
+          "place": "PT Mitrasoft Global Perdana",
           "link": "https://mitrasoft.com/",
           "position": "Fullstack Developer - Freelance",
           "since": "Jun 2019 - Aug 2019",
@@ -575,7 +567,7 @@
             "i-devicon-mysql"
           ],
           "detail": [
-            "I continue build CMS(Content Management System) Mecash, this continued project from my internship. I just change framework from java spring to python flask and from sql server to mysql."
+            "Continued the Mecash CMS from my internship, moving it from Java Spring to Python Flask and from SQL Server to MySQL"
           ]
         },
         {
@@ -595,19 +587,17 @@
           ],
           "detail": [
             "Built an internal Q&A and knowledge-sharing forum similar to StackOverflow",
-            "Designed for 50–100 internal users across departments to ask questions, give answers, and upvote solutions",
-            "Helped reduce repetitive questions and accelerated onboarding by ~40%",
-            "Improved internal documentation and knowledge retention in the organization",
+            "Designed for 50-100 internal users across departments to ask questions, give answers, and upvote solutions",
+            "Reduced repeated questions and cut onboarding time by ~40%",
             "=====",
             "Assisted in converting a desktop-based customer service system into a responsive web app",
             "Migrated core modules such as customer lookup, ticketing, and transaction",
-            "Improved accessibility for ~20–30 CS staff, enabling remote access and reducing support request handling time",
-            "Contributed to UI modernization and backend logic adaptation during web migration phase",
+            "Gave ~20-30 CS staff remote access, reducing support request handling time",
             "=====",
             "Developed a CMS to manage market banners, content, and promo material for the Mecash mobile app",
             "Used by marketing/admin teams to manage 100+ pieces of content monthly",
             "Integrated with Mecash App to instantly reflect updated content and promotions",
-            "Reduced marketing campaign update time by ~70% through centralized CMS and automation"
+            "Reduced marketing campaign update time by ~70%"
           ]
         }
       ]
@@ -759,7 +749,7 @@
               "link": "https://drive.google.com/file/d/1E2yXHAAjN5wlVBNdxLvUqMi7CCLiFLCZ/view?usp=drive_link"
             },
             {
-              "label": "1 Place Skill Competition District Bogor (LKS).",
+              "label": "1st Place Skill Competition District Bogor (LKS).",
               "link": "https://drive.google.com/file/d/1CRcEz0ImIhoLA2-QVOBODZ23PxBzQAAD/view?usp=drive_link"
             }
           ]
@@ -780,9 +770,9 @@
       },
       {
         "link": "/airlangga-yudiatama-pitch-deck.pdf",
-        "text": "My Portofolio"
+        "text": "My Portfolio"
       }
     ],
-    "copyright": "Copyright &copy; 2025 AIRGG All Right Reserved."
+    "copyright": "Copyright &copy; 2026 AIRGG. All rights reserved."
   }
 }
